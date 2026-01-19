@@ -87,7 +87,7 @@ export default async function HomePage({
         <span className='text-center text-sm'>you have no tasks yet 🥲</span>
       ) : (
         <ul className='flex flex-col gap-3 text-sm'>
-          {tasks.map((task) => (
+          {tasks.map((task: typeof tasks[number]) => (
             <li
               key={task.id}
               className='flex items-center gap-2 rounded-md border p-3'
